@@ -1,0 +1,7 @@
+# Raw unsplit 66.7 MB source backup (unused on the live site; exceeds GitHub's 50 MB recommended file size)
+public/assets/source/
+
+# Helper scripts & OS junk
+split_pdfs.py
+.DS_Store
+Thumbs.db
